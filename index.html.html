@@ -1,0 +1,171 @@
+<html>
+  <head>
+    <title>Music Web Player</title>
+    <style>
+      /* ====== BASIC STYLE ====== */
+      body {
+        background-color: lightgrey;
+        font-family: "Poppins", sans-serif;
+        color: #222;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* ====== CONTAINER ====== */
+      .container {
+        background: rgb(255, 255, 255);
+        width: 75%;
+        margin: 30px auto 0;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        transition: 0.3s;
+      }
+
+      /* ====== HEADING ====== */
+      h1 {
+        background-color: #333;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 10px;
+        width: fit-content;
+        margin: 20px auto;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      /* ====== MEDIA (gambar, video, audio) ====== */
+      img,
+      video {
+        border-radius: 15px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+        margin: 10px 0;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      img:hover,
+      video:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+      }
+
+      audio {
+        margin-top: 10px;
+      }
+
+      /* ====== BUTTON ====== */
+      a {
+        text-decoration: none;
+      }
+
+      .btn {
+        display: inline-block;
+        background: linear-gradient(45deg, #6a11cb, #2575fc);
+        color: white;
+        padding: 10px 25px;
+        border-radius: 25px;
+        margin: 15px 0;
+        transition: 0.3s;
+        font-weight: bold;
+      }
+
+      .btn:hover {
+        transform: scale(1.1);
+        background: linear-gradient(45deg, #ff512f, #dd2476);
+        box-shadow: 0 0 15px rgba(255, 81, 47, 0.5);
+      }
+
+      /* ====== HR LINE ====== */
+      hr {
+        width: 60%;
+        border: 1px solid #ccc;
+        margin: 30px auto;
+      }
+
+      /* ====== FOOTER (kotak abu tua + marquee) ====== */
+      footer {
+        background: #444;
+        color: white;
+        padding: 15px 0;
+        margin-top: 40px;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.3);
+      }
+
+      footer marquee {
+        font-size: 15px;
+        letter-spacing: 1px;
+      }
+
+      @media (max-width: 600px) {
+        .container {
+        width: 90%;
+        padding: 15px;
+        }
+
+        video {
+        width: 100%;
+        }
+
+        img {
+        width: 80%;
+        }
+
+        h1 {
+        font-size: 18px;
+        padding: 8px 15px;
+        }
+
+        .btn {
+        width: 80%;
+        font-size: 14px;
+        }
+     }
+
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>HINDIA - EVERYTHING U ARE</h1>
+      <center><img src="cover_hindia.jpg" width="200" /></center>
+
+      <center>
+        <video width="320" controls>
+          <source src="Everything_u_are-Hindia.mp4" type="video/mp4" />
+          Browser kamu tidak mendukung video tag.
+        </video>
+      </center>
+
+      <p>
+        <a href="Lirik_Hindia.jpg" download class="btn"
+          >Download Lirik Lagu “Everything U Are - Hindia”</a
+        >
+      </p>
+
+      <hr />
+
+      <h1>PUTING BELIUNG - TENXI, JOSHUA NATANAEL, JEMSII, DIA</h1>
+      <center><img src="cover_puting_beliung.jpg" width="200" /></center>
+
+      <center>
+        <audio controls>
+          <source src="Puting_Beliung_Audio.mp3" type="audio/mpeg" />
+          Browser kamu tidak mendukung audio tag.
+        </audio>
+      </center>
+
+      <p>
+        <a href="Lirik_Tenxi.jpg" download class="btn"
+          >Download Lirik Lagu “Puting Beliung”</a
+        >
+      </p>
+    </div>
+
+    <!-- ====== FOOTER BAR ====== -->
+    <footer>
+      <marquee>Hak Cipta & Copy : Shiva Alima N. M. - XII-D</marquee>
+    </footer>
+  </body>
+</html>
